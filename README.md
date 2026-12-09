@@ -45,6 +45,12 @@
 | [**Калькулятор НДС 2027**](https://github.com/DzDariya/nds-calculator-2027) | Точные расчёты на `BigInt`, история, автопубликация через GitHub Actions | [💚 живой сайт](https://dzdariya.github.io/nds-calculator-2027/) |
 | [**Мой бюджет**](https://github.com/DzDariya/-my-budget) | Доходы, расходы, лимиты и курсы ЦБ РФ — работает полностью офлайн | [💚 живой сайт](https://dzdariya.github.io/-my-budget/) |
 
+### 🖥 Настольные приложения
+
+| Проект | Описание | Демо |
+|---|---|---|
+| [**Прайс-Мастер**](https://github.com/DzDariya/PriceMaster) | Сравнение прайс-листов поставщиков: сопоставление товаров, поиск лучших цен, отчёт в Excel. Windows, всё локально | [📦 сборка по запросу](https://t.me/darya_f_ivanova) |
+
 ### 🌐 Сайты и лендинги
 
 | Проект | Описание | Демо |
