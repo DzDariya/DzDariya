@@ -103,4 +103,4 @@
 
 </div>
 
-<!-- ⚠️ Замени https://t.me/your_username на свой ник в Telegram -->
+<!-- ⚠️ Замени https://t.me/darya_f_ivanova -->
