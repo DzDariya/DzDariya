@@ -74,24 +74,24 @@
     <td align="center"><a href="https://dzdariya.github.io/salon/"><b>ЛИНИЯ</b> — студия красоты</a></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/aromatika.jpg" alt="AROMATIKA — сайт кофейни" width="100%"></td>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/salon.jpg" alt="ЛИНИЯ — сайт студии красоты" width="100%"></td>
+    <td align="center"><a href="https://dzdariya.github.io/aromatika-landing/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/aromatika.jpg" alt="AROMATIKA — сайт кофейни" width="100%"></a></td>
+    <td align="center"><a href="https://dzdariya.github.io/salon/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/salon.jpg" alt="ЛИНИЯ — сайт студии красоты" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://dzdariya.github.io/Anna_Levina/"><b>Анна Левина</b> — психолог</a></td>
     <td align="center"><a href="https://dzdariya.github.io/palette-studio/"><b>Palette Studio</b> — палитры 60–30–10</a></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/anna-levina.jpg" alt="Сайт психолога Анны Левиной" width="100%"></td>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/palette-studio.jpg" alt="Palette Studio — инструмент палитр" width="100%"></td>
+    <td align="center"><a href="https://dzdariya.github.io/Anna_Levina/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/anna-levina.jpg" alt="Сайт психолога Анны Левиной" width="100%"></a></td>
+    <td align="center"><a href="https://dzdariya.github.io/palette-studio/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/palette-studio.jpg" alt="Palette Studio — инструмент палитр" width="100%"></a></td>
   </tr>
   <tr>
     <td align="center"><a href="https://dzdariya.github.io/nds-calculator-2027/"><b>Калькулятор НДС 2027</b></a></td>
     <td align="center"><a href="https://dzdariya.github.io/-my-budget/"><b>Мой бюджет</b> — финансы</a></td>
   </tr>
   <tr>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/nds-calculator.jpg" alt="Калькулятор НДС 2027" width="100%"></td>
-    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/my-budget.jpg" alt="Мой бюджет — веб-приложение" width="100%"></td>
+    <td align="center"><a href="https://dzdariya.github.io/nds-calculator-2027/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/nds-calculator.jpg" alt="Калькулятор НДС 2027" width="100%"></a></td>
+    <td align="center"><a href="https://dzdariya.github.io/-my-budget/"><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/my-budget.jpg" alt="Мой бюджет — веб-приложение" width="100%"></a></td>
   </tr>
 </table>
 
