@@ -91,17 +91,9 @@
 
 <div align="center">
 
-<br>
-
 **Всего публикаций · текущая серия активности · самая длинная серия**
 
-<br><br>
-
 <img src="https://streak-stats.demolab.com?user=DzDariya&hide_border=true&theme=pastel&locale=ru" alt="Статистика активности GitHub" />
-
-<br><br>
-
-*Карточка обновляется автоматически: сколько всего публикаций сделано и как долго держится серия регулярной работы.*
 
 </div>
 
