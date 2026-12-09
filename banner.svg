@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Дарья Иванова — вайб-кодер">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FDF4FF"/>
+      <stop offset="0.5" stop-color="#FFF7ED"/>
+      <stop offset="1" stop-color="#ECFDF5"/>
+    </linearGradient>
+
+    <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8B5CF6"/>
+      <stop offset="0.5" stop-color="#EC4899"/>
+      <stop offset="1" stop-color="#14B8A6"/>
+    </linearGradient>
+
+    <linearGradient id="glassEdge" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.2"/>
+    </linearGradient>
+
+    <filter id="blur60" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="60"/>
+    </filter>
+
+    <filter id="softShadow" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="8" stdDeviation="16" flood-color="#A855F7" flood-opacity="0.18"/>
+    </filter>
+  </defs>
+
+  <!-- Фон -->
+  <rect width="1200" height="320" fill="url(#bg)"/>
+
+  <!-- Плавающие пастельные пятна -->
+  <g filter="url(#blur60)">
+    <circle cx="220" cy="90" r="130" fill="#E9D5FF" opacity="0.75">
+      <animate attributeName="cx" values="220;340;220" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="90;150;90" dur="11s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="960" cy="80" r="150" fill="#FFE4E6" opacity="0.8">
+      <animate attributeName="cx" values="960;840;960" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="80;160;80" dur="13s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="640" cy="260" r="140" fill="#D1FAE5" opacity="0.7">
+      <animate attributeName="cx" values="640;760;640" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="260;200;260" dur="12s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="1120" cy="240" r="110" fill="#FDE68A" opacity="0.55">
+      <animate attributeName="cx" values="1120;1020;1120" dur="17s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- Стеклянная карточка -->
+  <g filter="url(#softShadow)">
+    <rect x="70" y="55" width="700" height="210" rx="32" fill="#FFFFFF" fill-opacity="0.62" stroke="url(#glassEdge)" stroke-width="1.5"/>
+  </g>
+
+  <!-- Заголовок -->
+  <text x="110" y="140" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700" fill="url(#titleGrad)">Дарья Иванова</text>
+  <text x="110" y="192" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="500" fill="#475569">вайб-кодер · сайты и CRM-системы</text>
+
+  <!-- Пульсирующая точка "online" -->
+  <circle cx="118" cy="226" r="7" fill="#22C55E">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <text x="136" y="232" font-family="Segoe UI, Arial, sans-serif" font-size="17" fill="#64748B">открыта к проектам</text>
+
+  <!-- Плавающие стеклянные чипы-навыки -->
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600" text-anchor="middle">
+    <g>
+      <rect x="830" y="60" width="150" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.75" stroke="#DDD6FE" stroke-width="1.5"/>
+      <text x="905" y="92" fill="#7C3AED">HTML · CSS · JS</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -12;0 0" dur="5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="1010" y="130" width="130" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.75" stroke="#FBCFE8" stroke-width="1.5"/>
+      <text x="1075" y="162" fill="#DB2777">Node.js</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 12;0 0" dur="6s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="845" y="200" width="130" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.75" stroke="#A7F3D0" stroke-width="1.5"/>
+      <text x="910" y="232" fill="#0D9488">🤖 LLM</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -10;0 0" dur="5.5s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <rect x="1000" y="225" width="140" height="52" rx="26" fill="#FFFFFF" fill-opacity="0.75" stroke="#FED7AA" stroke-width="1.5"/>
+      <text x="1070" y="257" fill="#EA580C">✨ CRM</text>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 10;0 0" dur="6.5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+</svg>
