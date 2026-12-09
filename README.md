@@ -25,6 +25,18 @@
 
 ## 💼 Мои проекты
 
+### ⭐ Флагман: CRM кофейни «АРОМАТИКА»
+
+Полный цикл заказа — от витрины до выдачи — в одном окне: живая очередь, оплата и возвраты, роли сотрудников, финансы и журнал действий. Express + SQLite, 39 автотестов.
+
+[![Демо CRM](https://img.shields.io/badge/💚_Живое_демо-Открыть_CRM-8ee6a8?style=for-the-badge)](https://aromatika-crm.onrender.com) [![Исходники](https://img.shields.io/badge/📦_Исходники-GitHub-cccccc?style=for-the-badge)](https://github.com/DzDariya/AROMATIKA_CRM)
+
+> Вход: **«Войти как гость»** — логин `demo`, пароль `demo1234` (учебные данные)
+
+<img src="https://raw.githubusercontent.com/DzDariya/AROMATIKA_CRM/main/assets/queue.png" alt="Очередь заказов CRM АРОМАТИКА" width="100%" />
+
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
+
 ### 🏢 Системы и сервисы
 
 | Проект | Описание | Демо |
