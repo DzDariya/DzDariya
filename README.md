@@ -37,7 +37,7 @@
 
 | Проект | Описание | Демо |
 |---|---|---|
-| [**AROMATIKA**](https://github.com/DzDariya/aromatika-landing) | Кофейня: клик по напитку меняет цветовую гамму всего сайта, 3D-карточки, ARIA | [💚 живой сайт](https://aromatika-landing-474.netlify.app) |
+| [**AROMATIKA**](https://github.com/DzDariya/aromatika-landing) | Кофейня: клик по напитку меняет цветовую гамму всего сайта, 3D-карточки, ARIA | [💚 живой сайт](https://dzdariya.github.io/aromatika-landing/) |
 | [**Анна Левина**](https://github.com/DzDariya/Anna_Levina) | Сайт-визитка психолога с формой записи и AI-ассистентом | [💚 живой сайт](https://dzdariya.github.io/Anna_Levina/) |
 | [**Дарья Иванова**](https://github.com/DzDariya/daria-landing) | Лендинг дизайнера интерьера | [💚 живой сайт](https://dzdariya.github.io/daria-landing/) |
 | [**MODULA**](https://github.com/DzDariya/modula-landing) | Лендинг студии чат-ботов и Mini Apps | [💚 живой сайт](https://dzdariya.github.io/modula-landing/) |
@@ -63,6 +63,39 @@
 - **AI-редактор канала** — темы, посты и контент-план по архиву из 241 публикации
 
 </details>
+
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
+
+## 📸 Превью проектов / Screenshots
+
+<table>
+  <tr>
+    <td align="center"><a href="https://dzdariya.github.io/aromatika-landing/"><b>AROMATIKA</b> — кофейня</a></td>
+    <td align="center"><a href="https://dzdariya.github.io/salon/"><b>ЛИНИЯ</b> — студия красоты</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/aromatika.jpg" alt="AROMATIKA — сайт кофейни" width="100%"></td>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/salon.jpg" alt="ЛИНИЯ — сайт студии красоты" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://dzdariya.github.io/Anna_Levina/"><b>Анна Левина</b> — психолог</a></td>
+    <td align="center"><a href="https://dzdariya.github.io/palette-studio/"><b>Palette Studio</b> — палитры 60–30–10</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/anna-levina.jpg" alt="Сайт психолога Анны Левиной" width="100%"></td>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/palette-studio.jpg" alt="Palette Studio — инструмент палитр" width="100%"></td>
+  </tr>
+  <tr>
+    <td align="center"><a href="https://dzdariya.github.io/nds-calculator-2027/"><b>Калькулятор НДС 2027</b></a></td>
+    <td align="center"><a href="https://dzdariya.github.io/-my-budget/"><b>Мой бюджет</b> — финансы</a></td>
+  </tr>
+  <tr>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/nds-calculator.jpg" alt="Калькулятор НДС 2027" width="100%"></td>
+    <td><img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/assets/my-budget.jpg" alt="Мой бюджет — веб-приложение" width="100%"></td>
+  </tr>
+</table>
+
+*Каждая картинка кликабельна — ведёт на живой сайт.*
 
 <img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
