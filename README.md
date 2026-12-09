@@ -13,15 +13,15 @@
 ![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)
 ![Visitors](https://komarev.com/ghpvc/?username=DzDariya&color=A78BFA&style=for-the-badge)
 
-</div>
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
----
+</div>
 
 ## 👩‍💻 Обо мне
 
 Я **вайб-кодер**: ставлю задачу словами, а ИИ помогает превратить её в работающий продукт. Проектирую и запускаю **сайты, чат-боты, мини-приложения и CRM-системы** — с тестами, документацией и честным описанием ограничений. Без заглушек: каждая функция либо работает, либо её нет в продукте.
 
----
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
 ## 💼 Мои проекты
 
@@ -64,7 +64,7 @@
 
 </details>
 
----
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
 ## 🛠️ Стек
 
@@ -85,21 +85,27 @@
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
-## 📊 Статистика GitHub
+## 📊 Активность на GitHub
 
 <div align="center">
 
-*Карточки показывают активность и основные языки моих публичных проектов:*
+<br>
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=DzDariya&show_icons=true&hide_border=true&theme=pastel&include_all_commits=true&rank_icon=github&locale=ru" alt="Статистика GitHub" />
-&nbsp;
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DzDariya&layout=compact&hide_border=true&theme=pastel&locale=ru" alt="Основные языки" />
+**Всего публикаций · текущая серия активности · самая длинная серия**
+
+<br><br>
+
+<img src="https://streak-stats.demolab.com?user=DzDariya&hide_border=true&theme=pastel&locale=ru" alt="Статистика активности GitHub" />
+
+<br><br>
+
+*Карточка обновляется автоматически: сколько всего публикаций сделано и как долго держится серия регулярной работы.*
 
 </div>
 
----
+<img src="https://raw.githubusercontent.com/DzDariya/DzDariya/main/divider.svg" alt="" width="100%" />
 
 ## 📫 Контакты
 
