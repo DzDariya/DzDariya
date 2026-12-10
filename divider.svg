@@ -1,14 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="10" viewBox="0 0 1200 10" preserveAspectRatio="none" role="presentation">
   <defs>
     <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#C4B5FD">
-        <animate attributeName="stop-color" values="#C4B5FD;#F9A8D4;#A7F3D0;#C4B5FD" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0" stop-color="#160D12">
+        <animate attributeName="stop-color" values="#160D12;#70243F;#A64B68;#E8D9CC;#A64B68;#70243F;#160D12" dur="10s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="0.5" stop-color="#F9A8D4">
-        <animate attributeName="stop-color" values="#F9A8D4;#A7F3D0;#C4B5FD;#F9A8D4" dur="8s" repeatCount="indefinite"/>
+      <stop offset="0.5" stop-color="#A64B68">
+        <animate attributeName="stop-color" values="#A64B68;#E8D9CC;#70243F;#A64B68;#E8D9CC;#70243F;#A64B68" dur="10s" repeatCount="indefinite"/>
       </stop>
-      <stop offset="1" stop-color="#A7F3D0">
-        <animate attributeName="stop-color" values="#A7F3D0;#C4B5FD;#F9A8D4;#A7F3D0" dur="8s" repeatCount="indefinite"/>
+      <stop offset="1" stop-color="#E8D9CC">
+        <animate attributeName="stop-color" values="#E8D9CC;#A64B68;#70243F;#160D12;#70243F;#A64B68;#E8D9CC" dur="10s" repeatCount="indefinite"/>
       </stop>
     </linearGradient>
   </defs>
